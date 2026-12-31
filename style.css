@@ -77,8 +77,9 @@ background-color: #d6d5d5;
   border: 1px solid #f7da97;
 } 
 
-@media (max-width: 600px) {
+@media (max-width: 650px) {
   .botao, .input {
     width: 80%;
   }
+  
 }
