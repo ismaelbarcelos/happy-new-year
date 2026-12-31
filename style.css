@@ -1,0 +1,78 @@
+body{
+     margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: #060a19;
+      color: #fff4d4;
+      text-align: center;
+      font-family: Arial, sans-serif;
+}
+
+h1{
+ color: #f7da97;
+    font-size: clamp(3rem, 4vw, 1.55rem);
+      font-weight: 400;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      margin: 0 0 18px;
+}
+p{ 
+   color: #f7da97;
+    font-size: clamp(1rem, 4vw, 1.0rem);
+      font-weight: 400;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      margin: 0 0 18px;
+}
+
+#bem_vindo{
+display: flex;
+flex-direction: column;
+align-items: center;
+
+}
+#bem_vindo > h1,h2,button{
+  margin: 20px;
+}
+
+
+
+#contador{
+  margin-top:15px;
+  color: #f7da97;
+}
+
+.botao{
+  width: 500px;
+  background-color: #444d69ad;
+  color: #8b8686;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 25px;
+  text-align: center; 
+  border: 1px solid #fff4d4;
+}
+
+.botao:hover{
+  background-color: #161a25ad;
+  color: #444d69ad;
+}
+
+.input{
+  width: 500px;
+
+  color: #8b8686;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 25px;
+  text-align: center; 
+  border: 1px solid #fff4d4;
+} 
