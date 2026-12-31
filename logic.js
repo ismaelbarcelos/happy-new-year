@@ -54,7 +54,7 @@ formulario.addEventListener("submit", (event) => {
         return;
     }
    console.log("Nome capturado:", nome);
-    window.location.href = `index.html?nome=${encodeURIComponent(nome)}`;
+    window.location.href = `celebracao.html?nome=${encodeURIComponent(nome)}`;
 });
 
 
